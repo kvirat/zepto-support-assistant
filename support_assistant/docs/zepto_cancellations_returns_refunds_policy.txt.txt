@@ -1,0 +1,33 @@
+ZEPTO CANCELLATIONS, RETURNS & REFUNDS POLICY
+
+Introduction
+This document defines Zepto’s customer support policies regarding order cancellations, product return eligibility, quality assurance claims, and refund processing timelines. These rules apply across all product categories sold on the Zepto platform.
+
+1. Order Cancellation Policy
+- Free Cancellation Window: Customers may cancel an order free of charge within 60 seconds of order confirmation, provided the order status has not yet transitioned to "Out for Delivery."
+- Late Cancellation Fee: If a cancellation request is initiated after the 60-second window or once a delivery partner has been assigned, a flat INR 30 cancellation fee is deducted from the refund amount to compensate for dark store picking and dispatch logistics.
+- Non-Cancellable Orders: Orders cannot be canceled by the customer once the delivery partner reaches within 500 meters of the drop-off location.
+- Zepto-Initiated Cancellations: If an item goes out of stock during picking or a delivery partner experiences an emergency, Zepto may cancel the affected items or the entire order. No cancellation fee is charged, and a 100% refund is issued immediately.
+
+2. Return and Replacement Eligibility
+- Reporting Window: Issues with delivered items must be reported through the in-app "Help & Support" section within 24 hours of order delivery. Claims submitted after 24 hours are automatically closed.
+- Eligible Reasons for Return/Replacement:
+  * Damaged, leaked, or broken packaging upon arrival.
+  * Expired items or products with less than 15 days remaining before their printed expiration date (excluding fresh bakery and daily dairy items, which must be valid for at least 24 hours post-delivery).
+  * Missing items or incorrect items delivered compared to the digital invoice.
+  * Spoiled or visibly bruised fresh fruits, vegetables, meat, or seafood.
+- Non-Returnable Items: Opened personal care products, cosmetics, innerwear, baby food, hygiene essentials, and gift cards are non-returnable unless delivered in a damaged or expired state.
+- Verification Requirements: For damaged, spoiled, or incorrect item claims, customers must upload at least one clear photograph showing the product defect and the batch/expiry label via the in-app support chat.
+
+3. Refund Methods and Timelines
+- Zepto Wallet (Instant Refund): Customers opting for a refund to their in-app Zepto Wallet receive the credited balance within 15 minutes of claim approval. Zepto Wallet funds do not expire and can be used toward future orders with no minimum cart restriction.
+- Original Payment Method (Bank / UPI / Card): Refunds routed back to the original payment source are initiated immediately upon approval and reflect in the customer's account according to standard banking timelines:
+  * UPI Transfers: 24 to 48 hours.
+  * Debit and Credit Cards: 3 to 5 business days.
+  * Net Banking: 3 to 7 business days.
+- Cash on Delivery (COD) Orders: Refunds for verified issues on COD orders are credited exclusively to the customer's Zepto Wallet within 15 minutes of approval, or transferred via UPI ID upon manual verification within 48 hours.
+
+4. Partial Refunds and Fee Reversals
+- Partial Order Issues: If only one item in a multi-item order is missing or damaged, Zepto refunds the exact billed price of that specific item. Handling fees (INR 5) and delivery fees (INR 25, if applicable) are not refunded for partial claims.
+- Full Order Failure: If an entire order is canceled by Zepto, lost in transit, or rejected at the doorstep due to widespread transit damage, 100% of the order total—including delivery, surge, and INR 5 handling fees—is refunded.
+- Zepto Pass Subscription Refunds: The INR 99 Zepto Pass membership fee is non-refundable once any single benefit (such as a delivery fee waiver or surge discount) has been utilized during the active 30-day cycle. If zero benefits have been used, a full refund may be requested within 48 hours of subscription purchase.

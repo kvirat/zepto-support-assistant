@@ -1,0 +1,29 @@
+ZEPTO PAYMENTS, ZEPTO WALLET & PROMOTIONS POLICY
+
+Introduction
+This document outlines Zepto’s accepted payment methods, Zepto Wallet terms, promotional coupon rules, and billing guidelines. All monetary figures are denominated in Indian Rupees (INR) and apply to transactions completed on the Zepto mobile application.
+
+1. Accepted Payment Methods
+- Unified Payments Interface (UPI): Supports all major UPI applications and UPI IDs with zero transaction fees.
+- Cards: Accepts domestic Visa, Mastercard, RuPay, and American Express credit and debit cards. International cards are not supported.
+- Net Banking and Third-Party Wallets: Supports major Indian retail banks and approved digital wallets (Paytm, Amazon Pay, PhonePe Wallet).
+- Cash on Delivery (COD): Available on orders with a net payable value between INR 99 and INR 2,500. COD is disabled for orders exceeding INR 2,500 or for accounts with two or more prior undelivered COD rejections within a 30-day period.
+- Split Payments: Customers may combine their Zepto Wallet balance with any digital payment method (UPI, Card, or Net Banking) to complete a transaction. Split payments are not supported with Cash on Delivery.
+
+2. Zepto Wallet Rules and Limits
+- Wallet Balance Cap: A single Zepto account can hold a maximum Zepto Wallet balance of INR 10,000 at any given time.
+- Top-Up Limits: Users can add funds to their Zepto Wallet in increments starting from INR 100 up to INR 5,000 per transaction using UPI or debit/credit cards.
+- Credit Types:
+  * Refund Credits: Funds credited from order cancellations or approved return claims do not expire and can be applied to 100% of any future cart value.
+  * Promotional Cashback: Promotional credits issued via marketing campaigns expire 30 days from the date of issuance unless otherwise stated in the campaign terms, and can be used for up to 20% of the net cart value per order.
+- Non-Transferability: Zepto Wallet balances cannot be transferred to another Zepto user account or withdrawn directly to a bank account (except for verified COD order refunds via UPI as outlined in the Returns & Refunds Policy).
+
+3. Coupons, Vouchers, and Price Adjustments
+- Coupon Stacking: Only one promotional coupon code may be applied per order. Coupon discounts cannot be combined with bank-specific instant card discounts unless explicitly stated.
+- Minimum Cart Calculation: Coupon eligibility is calculated on the net item subtotal after product-level discounts, excluding delivery fees (INR 25), handling fees (INR 5), surge fees, and taxes.
+- Partial Refund Impact on Coupons: If a customer requests a partial refund on an order where a coupon was applied, the refund amount is calculated based on the effective discounted price paid for that specific item, not its Maximum Retail Price (MRP).
+- Price Protection: Product prices are locked at the moment of checkout confirmation. Zepto does not issue partial refunds if an item's catalog price drops after an order has been placed.
+
+4. Invoices and GST Billing
+- Digital Tax Invoices: A GST-compliant digital tax invoice is automatically generated upon order delivery and can be downloaded from the "Order History" section of the app.
+- GSTIN Input: Business customers can enter a valid 15-digit Goods and Services Tax Identification Number (GSTIN) on the checkout screen prior to payment to claim Input Tax Credit. GSTIN details cannot be added or modified retroactively once an invoice is generated.

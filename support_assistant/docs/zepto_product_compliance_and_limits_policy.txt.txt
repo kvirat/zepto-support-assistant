@@ -1,0 +1,26 @@
+ZEPTO PRODUCT COMPLIANCE, AGE-RESTRICTED ITEMS & QUANTITY LIMITS POLICY
+
+Introduction
+This document specifies Zepto’s operational rules regarding age-restricted products, cold-chain handling for temperature-sensitive goods, maximum item quantity limits per order, and packaging safety standards.
+
+1. Age-Restricted Items (18+ Verification)
+- Covered Categories: Non-alcoholic beverages labeled for adults, rolling papers, lighters, and select wellness products are strictly restricted to customers aged 18 years or older. (Note: Zepto does not sell tobacco, cigarettes, or alcoholic beverages.)
+- Mandatory ID Verification: Customers ordering age-restricted items must present a valid government-issued photo ID (Aadhaar Card, PAN Card, Passport, or Driving License) showing their date of birth to the delivery partner at the doorstep.
+- Failed Age Verification: If the recipient is under 18 or fails to produce a valid physical or DigiLocker ID upon delivery, the age-restricted items will be withheld and returned to the dark store. A flat INR 30 return logistics fee will be deducted before refunding the remaining item value to the customer's Zepto Wallet.
+
+2. Cold-Chain and Perishable Handling
+- Temperature Zones: Dark stores maintain separate storage zones for chilled dairy/beverages (2°C to 6°C) and frozen foods/ice creams (-18°C or below).
+- Insulated Transit Bags: Frozen items and fresh dairy are packed in dedicated thermal-insulated pouches inside the delivery partner's bag immediately prior to dispatch.
+- Doorstep Inspection for Frozen Goods: Customers are advised to check frozen items upon delivery. Melted or thawed frozen goods must be reported within 2 hours of delivery (stricter than the standard 24-hour reporting window) with photographic evidence to qualify for an instant replacement or refund.
+
+3. Maximum Order Quantity Limits
+- Household Consumption Cap: To prevent commercial hoarding and ensure inventory availability across hyperlocal zones, Zepto enforces per-order quantity caps on high-demand essentials:
+  * Cooking Oils and Ghee: Maximum 5 liters or 5 kilograms per order.
+  * Sugar, Rice, and Wheat Flour (Atta): Maximum 10 kilograms per SKU per order.
+  * Baby Formula and Diapers: Maximum 3 units per SKU per order.
+  * Beverages and Carbonated Drinks: Maximum 12 cans/bottles or 2 multi-packs per order.
+- Bulk Order Restrictions: Zepto does not support wholesale or B2B bulk procurement. Accounts repeatedly placing back-to-back orders to bypass quantity caps may have their ordering privileges temporarily restricted for 24 hours.
+
+4. Packaging and Bag Policy
+- Eco-Friendly Bags: All standard orders are packed in recyclable kraft paper bags covered under the mandatory INR 5 handling and packaging fee.
+- Separation of Goods: Raw meat, seafood, and household cleaning chemicals (such as bleach or detergents) are always sealed in separate inner leak-proof pouches and packed apart from fresh produce and ready-to-eat foods.

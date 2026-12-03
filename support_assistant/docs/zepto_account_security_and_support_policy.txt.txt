@@ -1,0 +1,24 @@
+ZEPTO ACCOUNT MANAGEMENT, SECURITY & CUSTOMER SUPPORT POLICY
+
+Introduction
+This document details Zepto’s policies regarding user account registration, data privacy, fair usage enforcement, delivery partner tipping, and customer support escalation channels.
+
+1. Account Registration and Access
+- One Account Per Number: Each Zepto account is linked to a single active +91 Indian mobile number verified via a 6-digit One-Time Password (OTP).
+- Saved Addresses: Users can save up to 10 distinct delivery addresses (e.g., Home, Work, Other) with custom landmark notes and gate instructions.
+- Account Deletion: Customers can request permanent account deletion via "Profile > Account Settings > Delete Account." Deletion requests are processed within 7 business days, provided there are no active orders, pending refunds, or unpaid balances. Any remaining promotional Zepto Wallet credits are forfeited upon account deletion.
+
+2. Delivery Partner Tipping and Conduct
+- Optional Tipping: Customers may add a voluntary tip of INR 10, INR 20, INR 30, or a custom amount (up to INR 200) either at checkout or up to 24 hours after order delivery.
+- 100% Pass-Through: 100% of customer tips are transferred directly to the assigned delivery partner without any platform commission or deduction. Tips cannot be refunded once an order is delivered.
+- Doorstep Delivery Standard: Delivery partners are trained to deliver orders directly to the customer's apartment doorstep. If a residential society restricts delivery personnel at the main security gate, the partner will coordinate with the customer to hand over the order at the designated gate drop-off point.
+
+3. Fair Usage and Account Restrictions
+- Claim Abuse Monitoring: Zepto monitors accounts for abnormal return or refund claim patterns (such as reporting missing items on more than 4 consecutive orders or submitting altered photographs).
+- Account Flags: Accounts flagged for suspicious claim activity may be required to provide a 4-digit delivery PIN (sent via SMS) to the delivery partner before handover, or may have instant wallet refunds disabled in favor of manual quality-team review (taking 24 to 48 hours).
+- Abusive Behavior: Zero tolerance is enforced against verbal abuse, harassment, or physical threats directed at delivery partners or support agents. Confirmed violations result in immediate, permanent account suspension.
+
+4. Customer Support Channels and Escalation
+- Primary Support (In-App Chat): Available 24/7 via the "Help & Support" tab. Automated resolution handles missing/damaged item claims under INR 500 within 2 minutes; complex issues connect to a live support agent within 3 minutes.
+- Email Escalation: For unresolved billing disputes, GST invoice issues, or feedback, customers can write to support@zeptonow-demo.example.com with their 10-digit Order ID. Email queries receive a response within 12 hours.
+- Grievance Officer: If a ticket remains unresolved after 72 hours, customers may escalate the case to the Grievance Officer via the in-app "Escalate Issue" button, which guarantees a final resolution update within 5 business days.

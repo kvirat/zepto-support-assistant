@@ -1,0 +1,31 @@
+ZEPTO DELIVERY, ORDERING & FEE POLICY
+
+Introduction
+This document outlines Zepto’s operational guidelines regarding serviceable delivery zones, estimated delivery windows, order placement, fee structures, and real-time order tracking. All timelines, thresholds, and fees listed below apply to standard consumer orders placed via the Zepto mobile application.
+
+1. Serviceable Zones and Operating Hours
+- Delivery Radius: Zepto fulfills orders exclusively through hyperlocal dark stores. Serviceability is restricted to pin codes within a 3.5-kilometer radius of an active Zepto dark store.
+- Standard Operating Hours: Most Zepto dark stores operate from 6:00 AM to 1:00 AM daily. Select high-density metropolitan zones offer 24/7 delivery; exact availability is displayed at checkout based on the user's saved delivery address.
+- Scheduled Orders: Zepto operates on an on-demand quick-commerce model and does not support advance scheduling for future dates or custom time slots.
+
+2. Delivery Timelines and Delays
+- Standard Delivery Window: Zepto delivers grocery and household essentials within 10 to 30 minutes of order confirmation, depending on the customer’s delivery zone, item availability, and current dark store order volume.
+- Weather and Peak-Hour Adjustments: During heavy rainfall, severe traffic congestion, or national holidays, estimated delivery windows may extend to 35 to 45 minutes. Customers are notified of extended timelines on the checkout screen prior to payment.
+- Unattended Delivery: If a delivery partner is unable to reach the customer via phone or intercom upon arrival, the partner will wait at the delivery location for up to 7 minutes before marking the order as undeliverable and returning the items to the dark store.
+
+3. Order Value Thresholds and Fee Structure
+- Minimum Order Value (MOV): The minimum cart value required to place an order is INR 99 (excluding taxes and fees).
+- Standard Delivery Fee: Delivery is free on all orders with a net cart value of INR 149 or higher. Orders between INR 99 and INR 148 incur a flat INR 25 delivery fee.
+- Handling and Packaging Fee: A flat INR 5 handling fee is applied to all orders to cover eco-friendly paper bags and temperature-controlled packaging for perishables.
+- Surge / Rain Fee: During extreme weather events or peak demand periods, a dynamic surge fee ranging from INR 10 to INR 20 may apply. This fee is itemized clearly on the checkout summary before order placement.
+- Small Cart Fee: Orders below INR 99 are not permitted unless covered under a promotional voucher, in which case a INR 35 small cart fee applies.
+
+4. Order Modifications and Tracking
+- Live Tracking: Once an order is confirmed, customers can track order preparation ("Packing at Dark Store") and transit ("Out for Delivery") in real time via the in-app GPS map.
+- Post-Confirmation Edits: Because dark store picking begins within 45 seconds of order confirmation, items cannot be added, removed, or swapped once an order is placed. Customers must place a separate order for additional items.
+- Delivery Address Changes: The delivery address cannot be modified after order confirmation. If an incorrect address was selected, the customer must cancel the order within the permitted cancellation window and reorder.
+
+5. Zepto Pass Membership Benefits
+- Membership Fee: Zepto Pass is an optional monthly subscription priced at INR 99 per 30-day cycle.
+- Free Delivery Benefit: Zepto Pass members receive unlimited free delivery on all orders with a net cart value of INR 99 or higher (waiving the standard INR 25 delivery fee on orders between INR 99 and INR 148).
+- Surge Fee Waiver: Zepto Pass waives up to INR 15 of any applicable Surge or Rain Fee per order. Handling fees (INR 5) still apply to member orders.
